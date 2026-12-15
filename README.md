@@ -1,6 +1,6 @@
 # gae-dispatcher-emulator
 
-[![Build Status](https://travis-ci.org/karupanerura/gae-dispatcher-emulator.svg?branch=master)](https://travis-ci.org/karupanerura/gae-dispatcher-emulator)
+[![Actions Status](https://github.com/karupanerura/gae-dispatcher-emulator/actions/workflows/test.yaml/badge.svg)](https://github.com/karupanerura/gae-dispatcher-emulator/actions)
 [![codecov](https://codecov.io/gh/karupanerura/gae-dispatcher-emulator/branch/master/graph/badge.svg)](https://codecov.io/gh/karupanerura/gae-dispatcher-emulator)
 [![GoDoc](https://godoc.org/github.com/karupanerura/gae-dispatcher-emulator?status.svg)](http://godoc.org/github.com/karupanerura/gae-dispatcher-emulator)
 
